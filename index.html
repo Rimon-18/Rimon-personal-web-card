@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rimon's Web Card</title>
+    <style>
+        :root{
+            --bg-color: #f0f0f0;
+            --card-bg: #ffffff;
+            --text-color: #222;
+            --button-bg: #0073b1;
+            --button-hover: #005f8d;
+        }
+        body.dark-mode {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --text-color: #f0f0f0;
+            --button-bg: #005f8d;
+            --button-hover: #0073b1;
+        }
+          body{
+            background-color: var(--bg-color);
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            height: 80vg ;
+            margin: 0;
+            transition: background-color 0.3s ease;;
+          }
+
+
+
+        .card{
+            background-color: var(--card-bg);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 20px 10px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 1000px;
+            color: var(--text-color);
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .card h1{
+            color: red;
+        } .card h2{
+              color: deeppink;
+        } 
+        .links a{
+            display: inline-block;
+            margin: 5px;
+            padding: 8px 5px;
+            text-decoration: none;
+            
+            background: var(--button-bg);
+            color: white;
+            border-radius: 5px;
+            transition: background 0.3s;
+            
+        }
+        
+        .links a:hover{
+            background: var(--button-hover);
+        }
+
+      .toggle-btn {
+        margin-top: 20px;
+        padding: 6px 12px;
+        border: none;
+        background-color: #444;
+        color: white;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+      }
+
+      .toggle-btn:hover{
+        background-color: #222;
+      }
+
+    </style>
+</head>
+
+<body>
+       <div class="card"> 
+    <h1> -:HEY WELCOME T0 MY PERSONAL WEB CARD:- </h1>
+    
+    <ol type="A">
+        <li>
+            <h2> Name:- <h3>RIMON NANDI</h3></h2>
+        </li>
+        <li>
+            <h2>
+                Goal:- <h3>This is a basic personal web card i created using "HTML" and "CSS" to practice and showcase my
+                starting journey into full-stack web development.</h3>
+            </h2>
+        </li>
+        <li>
+            <h2> Skill:-</h2>
+        </li>
+
+
+
+        <ul>
+
+            <li type="square">
+                <h3> HTML (structure)</h3>
+            </li>
+            <li type="square">
+                <h3>CSS (color,font,alignment,basic styling)</h3>
+            </li>
+            <li type="square"> <h3> JavaScript (basic DOM)</h3></li>
+
+        </ul>
+        <li>
+            <h2>
+                Short Bio:-
+            </h2>
+        </li>
+        <h3>
+            Hi! I'm a 2nd-year B.tech student from Techno India University. Exploring the world of full-stack web
+            development alongside my academic journey.
+        </h3>
+        <li>
+            <h2>
+                Contact Info:-
+            </h2>
+        </li>
+        <div class="links">
+            <a href="mailto:rimonnandi999@gmail.com" target="_blank">Email</a>
+             
+            <br>
+            <br>
+            <a href="https://www.linkedin.com/in/rimon-nandi/" target="_blank">linkedin</a>
+            <br>
+            <br>
+            <a href="https://www.instagram.com/rimonnandi007/" target="_blank">Instagram</a>
+
+        </div>
+        </div>
+    </ol>
+
+    <button class="toggle-btn" onclick="toggleDarkmode()">Toggle Dark Mode</button>
+    <script>
+    function toggleDarkmode() { 
+        document.body.classList.toggle('dark-mode');}
+        </script>
+
+</body>
+
+</html>
